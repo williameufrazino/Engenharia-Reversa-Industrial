@@ -8,4 +8,5 @@ Engenharia reversa e desenvolvimento de hardware e firmware embarcado para aplic
 
 ### 2. Projeto da placa eletrônica
 
-![Projeto da placa eletrônica](imagens/02-projeto-placa-eletronica.png)
+
+![Placa eletrônica](imagens/02-projeto-placa-eletronica.png)
