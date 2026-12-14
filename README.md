@@ -4,9 +4,9 @@ Engenharia reversa e desenvolvimento de hardware e firmware embarcado para aplic
 
 ### 1. Projeto da placa de controle
 
-![Projeto da placa de controle](imagens/01-projeto-placa-controle.png)
+![Projeto da placa de controle](images/01-projeto-placa-controle.png)
 
 ### 2. Projeto da placa eletrônica
 
 
-![Placa eletrônica](imagens/02-projeto-placa-eletronica.png)
+![Placa eletrônica](images/02-projeto-placa-eletronica.png)
